@@ -234,3 +234,7 @@ footer.foot { border-top: 1px solid var(--line); }
   article { border: 0; box-shadow: none; padding: 0; }
 }
 .toc[hidden], .toc-m[hidden] { display: none !important; }
+
+/* Daymark and Papers pages: the header icon and name (these were inline style="" attributes before the CSP). */
+.wordmark img.app-mark { border-radius: 8px; vertical-align: middle; }
+.wordmark .app-name { font-size: 1.15rem; vertical-align: middle; }
